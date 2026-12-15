@@ -8,5 +8,5 @@
 .doma select{display:block;margin-top:4px;width:100%;padding:10px;border:1px solid #afbfab;border-radius:10px;background:white;color:#23372b}
 .doma button{cursor:pointer}.doma output{display:block;margin-top:14px}.doma [hidden]{display:none}
 .doma ul{padding-left:22px;margin-top:6px}.doma strong{color:#284533}.doma small{display:block;margin-top:12px}.doma form{margin-top:16px}
-.doma #doma-course{margin-top:24px}.doma #doma-complete{margin:14px 0 0}.doma a:focus-visible,.doma button:focus-visible,.doma select:focus-visible{outline:3px solid #805333;outline-offset:3px}
+.doma #doma-complete{margin:14px 0}.doma a:focus-visible,.doma button:focus-visible,.doma select:focus-visible{outline:3px solid #805333;outline-offset:3px}
 @media(max-width:730px){.doma-grid{grid-template-columns:1fr}.doma{border-radius:22px}}

@@ -29,46 +29,6 @@
     get('result').replaceChildren(heading, list);
   });
 
-  const products = new Map([
-    ['program', 'Программа «Понятный домашний уход» · 990 ₽, пример цены'],
-    ['kit', 'Набор «Базовый уход» · демонстрационный состав'],
-  ]);
-  const basket = new Set();
-  const cart = get('cart');
-  function renderCart() {
-    cart.hidden = basket.size === 0;
-    get('items').replaceChildren(...Array.from(basket, (key) => {
-      const row = document.createElement('li');
-      row.textContent = products.get(key);
-      return row;
-    }));
-  }
-  for (const key of products.keys()) {
-    get(key).addEventListener('click', () => {
-      basket.add(key);
-      get('status').textContent = '';
-      renderCart();
-      cart.focus();
-    });
-  }
-  get('clear').addEventListener('click', () => {
-    basket.clear();
-    renderCart();
-    get('status').textContent = 'Демокорзина очищена.';
-    get('program').focus();
-  });
-  get('checkout').addEventListener('click', () => {
-    const hasCourse = basket.has('program');
-    basket.clear();
-    renderCart();
-    get('status').textContent = 'Демозаказ подтверждён.';
-    if (hasCourse) {
-      get('course').hidden = false;
-      get('course').focus();
-    } else {
-      get('kit').focus();
-    }
-  });
   get('done').addEventListener('click', () => {
     get('done').disabled = true;
     get('complete').textContent = 'День 1 отмечен как пройденный.';
