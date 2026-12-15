@@ -28,9 +28,4 @@
     }
     get('result').replaceChildren(heading, list);
   });
-
-  get('done').addEventListener('click', () => {
-    get('done').disabled = true;
-    get('complete').textContent = 'День 1 отмечен как пройденный.';
-  });
 })();
